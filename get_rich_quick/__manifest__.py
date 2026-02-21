@@ -26,7 +26,7 @@ This is not financial advice.
     'assets': {},
     'price': 1000000000.00,
     'currency': 'EUR',
-    'images': [],
+    'images': ['static/description/banner.gif'],
     'application': True,
     'installable': True,
     'auto_install': False,
